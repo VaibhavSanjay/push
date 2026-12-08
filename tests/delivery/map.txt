@@ -1,0 +1,31 @@
+type octile
+height 27
+width 21
+map
+TTTTTTTTTTTTTTTTTTTTT
+T......T.....T......T
+TTTT.TTT.....TTT.TTTT
+TTTT.TTT.....TTT.TTTT
+T...................T
+TTTT.TTT.....TTT.TTTT
+TTTT.TTT.....TTT.TTTT
+T......T.....T......T
+TTTTTTTT.....TTTTTTTT
+TTTTTTTT.....TTTTTTTT
+T......T.....T......T
+TTTT.TTT.....TTT.TTTT
+TTTT.TTT.....TTT.TTTT
+T...................T
+TTTT.TTT.....TTT.TTTT
+TTTT.TTT.....TTT.TTTT
+T......T.....T......T
+TTTTTTTT.....TTTTTTTT
+TTTTTTTT.....TTTTTTTT
+T......T.....T......T
+TTTT.TTT.....TTT.TTTT
+TTTT.TTT.....TTT.TTTT
+T...................T
+TTTT.TTT.....TTT.TTTT
+TTTT.TTT.....TTT.TTTT
+T......T.....T......T
+TTTTTTTTTTTTTTTTTTTTT
